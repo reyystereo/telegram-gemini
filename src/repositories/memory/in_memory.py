@@ -1,6 +1,6 @@
 from src.conversation.manager import ConversationManager
 from src.models.conversation import Conversation
-from src.repositories.memory_repository import MemoryRepository
+from src.repositories.memory.base import MemoryRepository
 
 
 class InMemoryRepository(MemoryRepository):

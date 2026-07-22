@@ -1,4 +1,4 @@
-from src.repositories.in_memory_repository import InMemoryRepository
+from src.repositories.memory.in_memory import InMemoryRepository
 
 
 def test_repository_returns_same_conversation():

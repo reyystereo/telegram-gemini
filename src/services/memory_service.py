@@ -1,7 +1,7 @@
 from src.models.conversation import Conversation
 
-from src.repositories.in_memory_repository import InMemoryRepository
-from src.repositories.memory_repository import MemoryRepository
+from src.repositories.memory.in_memory import InMemoryRepository
+from src.repositories.memory.base import MemoryRepository
 
 
 class MemoryService:
